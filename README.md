@@ -19,6 +19,23 @@ Aplikasi web mini dan landing page untuk membantu **siswa SMA dan mahasiswa** me
 
 ---
 
+## Tangkapan Layar
+
+### 1. Landing Page
+![Landing Page BelajarPas](Screenshoot/LandingPage.png)
+
+### 2. Kuis 8 Pertanyaan (Pertanyaan 1 & Pertanyaan 8)
+![Pertanyaan 1 Kuis BelajarPas](Screenshoot/Pertanyaan1.png)
+![Pertanyaan 8 Kuis BelajarPas](Screenshoot/Pertanyaan8.png)
+
+### 3. Formulir Nama & Email (Dummy)
+![Formulir Nama dan Email BelajarPas](Screenshoot/TampilanMasukkan%20Nama%20Dan%20Email.png)
+
+### 4. Halaman Hasil & Rincian Skor
+![Halaman Hasil BelajarPas](Screenshoot/Hasil.png)
+
+---
+
 ## Tech Stack
 
 - **Frontend:** React 19 + Vite 8
@@ -35,6 +52,12 @@ BelajarPAS/
 ├── public/
 │   ├── favicon.ico
 │   └── favicon.svg
+├── Screenshoot/
+│   ├── LandingPage.png
+│   ├── Pertanyaan1.png
+│   ├── Pertanyaan8.png
+│   ├── TampilanMasukkan Nama Dan Email.png
+│   └── Hasil.png
 ├── src/
 │   ├── components/
 │   │   ├── LandingPage.jsx
