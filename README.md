@@ -1,16 +1,81 @@
-# React + Vite
+# BelajarPas — Kuis Gaya Belajar
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Aplikasi web mini dan landing page untuk membantu **siswa SMA dan mahasiswa** mengenali gaya belajar dominan (**Visual**, **Auditori**, atau **Kinestetik**) dalam konteks persiapan ujian dan studi akademik.
 
-Currently, two official plugins are available:
+**Demo Online:** https://belajarpas-ten.vercel.app/
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Fitur Utama
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Landing Page (3B+):** Menjelaskan masalah belajar menjelang ujian, manfaat kuis, cara kerja 3 langkah, preview 3 profil gaya belajar, FAQ singkat, serta tombol ajakan menuju kuis.
+- **Kuis 8 Pertanyaan (3A):** Skenario kebiasaan belajar untuk ujian & akademik (PAS, UTBK, UTS, UAS) lengkap dengan progress bar, tombol `Sebelumnya`/`Selanjutnya`, dan validasi jawaban wajib.
+- **Formulir Nama & Email Dummy (3A):** Gerbang personalisasi sebelum hasil ditampilkan dengan validasi format sisi klien—tanpa login dan tanpa penyimpanan ke basis data.
+- **Halaman Hasil Lengkap (3A):**
+  - Sapaan personal serta profil gaya belajar dominan (*tie-breaker* deterministik pada soal prioritas `[8, 5, 1]` jika skor seri).
+  - Grafik persentase Visual, Auditori, dan Kinestetik (pembulatan total tepat `100%`).
+  - 5 tips taktis persiapan ujian & akademik + 3 rekomendasi media/kebiasaan belajar.
+  - Tombol **Salin Ringkasan Hasil** dan **Ulangi Kuis**.
 
-## Expanding the Oxlint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Tech Stack
+
+- **Frontend:** React 19 + Vite 8
+- **Ikon:** `lucide-react`
+- **Styling:** CSS murni dengan desain responsif *mobile-first* & Google Fonts (`Plus Jakarta Sans`, `Inter`)
+- **Linter:** Oxlint
+
+---
+
+## Struktur Proyek
+
+```text
+BelajarPAS/
+├── public/
+│   ├── favicon.ico
+│   └── favicon.svg
+├── src/
+│   ├── components/
+│   │   ├── LandingPage.jsx
+│   │   ├── LeadFormGate.jsx
+│   │   ├── Navbar.jsx
+│   │   ├── QuizFlow.jsx
+│   │   └── ResultView.jsx
+│   ├── data/
+│   │   └── quizData.js
+│   ├── utils/
+│   │   └── scoring.js
+│   ├── App.jsx
+│   ├── index.css
+│   └── main.jsx
+├── index.html
+├── package.json
+└── vite.config.js
+```
+
+---
+
+## Menjalankan Secara Lokal
+
+Pastikan Node.js dan npm sudah terpasang, lalu jalankan perintah berikut:
+
+```bash
+# 1. Install dependensi
+npm install
+
+# 2. Jalankan server pengembangan
+npm run dev
+
+# 3. Pemeriksaan lint
+npm run lint
+
+# 4. Build produksi
+npm run build
+```
+
+---
+
+## Catatan Simulasi
+
+Aplikasi ini dibuat sebagai proyek demo edukatif. Isian nama dan email pada formulir sebelum hasil hanya disimpan sementara di memori browser untuk personalisasi tampilan hasil, tidak dikirim ke server, dan tidak disimpan ke basis data mana pun.
